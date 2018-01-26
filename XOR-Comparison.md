@@ -21,25 +21,25 @@ For each implementation, I ran 10 trials of 1000 experiments. For each trial I c
 ## Results
 Implementation|Failures per 1000|Nodes|Connections|Evaluations|Hidden Nodes
 -|-|-|-|-|-
-Stanley Baseline|36.5|6.8|10.9|5566.4|2.81
-Stanley Gaussrand|13|6.9|11.0|5557.0|2.92
-EVO baseline|8.5|7.1|12.5|2673.9|4.14
+Stanley Baseline|36.5|6.8|10.9|5566.4|2.8
+Stanley Gaussrand|13|6.9|11.0|5557.0|2.9
+EVO baseline|1.5|5.9|9.7|2531.8|2.9
 
-Dr. Stanley's code, with the `gaussrand` adjustment, clearly produces more efficient networks. EVO solves the experiment slightly more often, though, and in roughly half the time but with more complex networks. 
+EVO produces networks roughly on par in complexity with Dr. Stanley's code with the `gaussrand` modification, but with fewer failures and approximately half the evaluations.
 
 ## Raw data
 Description|Runs|Failures|Mean Nodes|Mean Conns|Mean Evals|Mean Hidden
 -|-|-|-|-|-|-
-EVO Baseline|1000|5|7.2|12.8|2770.2|4.2
-EVO Baseline|1000|6|7.1|12.4|2649.0|4.1
-EVO Baseline|1000|6|7.1|12.4|2663.0|4.1
-EVO Baseline|1000|7|7.2|12.7|2740.5|4.2
-EVO Baseline|1000|8|7.1|12.4|2678.1|4.1
-EVO Baseline|1000|9|7.2|12.6|2667.1|4.2
-EVO Baseline|1000|10|7.1|12.6|2680.6|4.1
-EVO Baseline|1000|11|7.1|12.5|2669.6|4.1
-EVO Baseline|1000|11|7.2|12.5|2694.7|4.2
-EVO Baseline|1000|13|7.1|12.4|2653.1|4.1
+EVO Baseline|1000|1|5.9|9.6|2544.0|2.9
+EVO Baseline|1000|1|5.9|9.7|2495.7|2.9
+EVO Baseline|1000|1|5.9|9.7|2559.4|2.9
+EVO Baseline|1000|1|6.0|9.8|2550.7|3.0
+EVO Baseline|1000|1|6.0|9.8|2576.8|3.0
+EVO Baseline|1000|2|5.9|9.6|2453.5|2.9
+EVO Baseline|1000|2|5.9|9.7|2533.4|2.9
+EVO Baseline|1000|3|5.9|9.5|2505.0|2.9
+EVO Baseline|1000|4|5.8|9.4|2488.0|2.8
+EVO Baseline|1000|4|6.0|9.8|2530.3|3.0
 Stanley Baseline|1000|26|6.8|10.9|5585.7|2.8
 Stanley Baseline|1000|26|6.8|10.9|5501.4|2.8
 Stanley Baseline|1000|34|6.8|10.8|5697.1|2.8
