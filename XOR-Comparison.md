@@ -23,23 +23,23 @@ Implementation|Failures per 1000|Nodes|Connections|Evaluations|Hidden Nodes
 -|-|-|-|-|-
 Stanley Baseline|36.5|6.8|10.9|5566.4|2.8
 Stanley Gaussrand|13|6.9|11.0|5557.0|2.9
-EVO baseline|1.5|5.9|9.7|2531.8|2.9
+EVO baseline|0.5|5.9|9.4|2517.3|2.9
 
-EVO produces networks roughly on par in complexity with Dr. Stanley's code with the `gaussrand` modification, but with fewer failures and approximately half the evaluations.
+EVO produces networks roughly on par in complexity with Dr. Stanley's code with the `gaussrand` modification, but with fewer failures and approximately half the evaluations. EVO does contain enhancements not found in Dr. Stanley's implementation (such as self-adjusting compatibility threshold for speciation as described in the [NEAT Software FAQ](http://www.cs.ucf.edu/~kstanley/neat.html#FAQ1)) as well as different methods for fitness comparison, parent selection, etc. so these numbers are not apples to apples. 
 
 ## Raw data
 Description|Runs|Failures|Mean Nodes|Mean Conns|Mean Evals|Mean Hidden
 -|-|-|-|-|-|-
-EVO Baseline|1000|1|5.9|9.6|2544.0|2.9
-EVO Baseline|1000|1|5.9|9.7|2495.7|2.9
-EVO Baseline|1000|1|5.9|9.7|2559.4|2.9
-EVO Baseline|1000|1|6.0|9.8|2550.7|3.0
-EVO Baseline|1000|1|6.0|9.8|2576.8|3.0
-EVO Baseline|1000|2|5.9|9.6|2453.5|2.9
-EVO Baseline|1000|2|5.9|9.7|2533.4|2.9
-EVO Baseline|1000|3|5.9|9.5|2505.0|2.9
-EVO Baseline|1000|4|5.8|9.4|2488.0|2.8
-EVO Baseline|1000|4|6.0|9.8|2530.3|3.0
+EVO Baseline|1000|0|5.8|9.3|2460.9|2.8
+EVO Baseline|1000|0|5.8|9.4|2539.3|2.8
+EVO Baseline|1000|0|5.9|9.5|2520.8|2.9
+EVO Baseline|1000|0|5.9|9.4|2512.9|2.9
+EVO Baseline|1000|0|5.9|9.5|2513.7|2.9
+EVO Baseline|1000|1|5.9|9.7|2566.2|2.9
+EVO Baseline|1000|1|6.0|9.8|2622.6|3.0
+EVO Baseline|1000|2|5.7|9.2|2429.2|2.7
+EVO Baseline|1000|2|5.8|9.3|2495.0|2.8
+EVO Baseline|1000|2|5.9|9.6|2556.7|2.9
 Stanley Baseline|1000|26|6.8|10.9|5585.7|2.8
 Stanley Baseline|1000|26|6.8|10.9|5501.4|2.8
 Stanley Baseline|1000|34|6.8|10.8|5697.1|2.8
