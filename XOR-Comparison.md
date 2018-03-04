@@ -21,42 +21,55 @@ For each implementation, I ran 10 trials of 1000 experiments. For each trial I c
 ## Results
 Implementation|Failures per 1000|Nodes|Connections|Evaluations|Hidden Nodes
 -|-|-|-|-|-
-Stanley Baseline|36.5|6.8|10.9|5566.4|2.8
-Stanley Gaussrand|13|6.9|11.0|5557.0|2.9
-EVO baseline|0.5|5.9|9.4|2517.3|2.9
+stanley-basline|36.5|6.8|10.9|5566.4|2.8
+stanley-gauss|13|6.9|11.0|5557.0|2.9
+evo-baseline|1.8|5.8|9.5|2645.1|2.8
+evo-novelty|8.9|5.7|9.1|2788.0|2.7
 
 EVO produces networks roughly on par in complexity with Dr. Stanley's code with the `gaussrand` modification, but with fewer failures and approximately half the evaluations. EVO does contain enhancements not found in Dr. Stanley's implementation (such as self-adjusting compatibility threshold for speciation as described in the [NEAT Software FAQ](http://www.cs.ucf.edu/~kstanley/neat.html#FAQ1)) as well as different methods for fitness comparison, parent selection, etc. so these numbers are not apples to apples. 
+
+UPDATE 2018-03-04: Implemented novelty search and add the XOR results. Interestingly, novelty search tends to find a slightly less complex network albeit in a slightly longer time. Also, as other changes and fixes have been applied to EVO overall, I updated the evo-baseline values to reflect the current state of the library. 
 
 ## Raw data
 Description|Runs|Failures|Mean Nodes|Mean Conns|Mean Evals|Mean Hidden
 -|-|-|-|-|-|-
-EVO Baseline|1000|0|5.8|9.3|2460.9|2.8
-EVO Baseline|1000|0|5.8|9.4|2539.3|2.8
-EVO Baseline|1000|0|5.9|9.5|2520.8|2.9
-EVO Baseline|1000|0|5.9|9.4|2512.9|2.9
-EVO Baseline|1000|0|5.9|9.5|2513.7|2.9
-EVO Baseline|1000|1|5.9|9.7|2566.2|2.9
-EVO Baseline|1000|1|6.0|9.8|2622.6|3.0
-EVO Baseline|1000|2|5.7|9.2|2429.2|2.7
-EVO Baseline|1000|2|5.8|9.3|2495.0|2.8
-EVO Baseline|1000|2|5.9|9.6|2556.7|2.9
-Stanley Baseline|1000|26|6.8|10.9|5585.7|2.8
-Stanley Baseline|1000|26|6.8|10.9|5501.4|2.8
-Stanley Baseline|1000|34|6.8|10.8|5697.1|2.8
-Stanley Baseline|1000|34|6.8|10.9|5547.1|2.8
-Stanley Baseline|1000|35|6.8|10.7|5532.3|2.8
-Stanley Baseline|1000|38|6.8|10.9|5546.1|2.8
-Stanley Baseline|1000|38|6.8|11.0|5744.4|2.8
-Stanley Baseline|1000|41|6.7|10.6|5598.8|2.7
-Stanley Baseline|1000|45|6.8|10.9|5618.7|2.8
-Stanley Baseline|1000|50|6.8|10.7|5461.9|2.8
-Stanley Gauss|1000|8|6.9|11.0|5533.3|2.9
-Stanley Gauss|1000|8|6.9|11.1|5535.8|2.9
-Stanley Gauss|1000|9|6.9|11.2|5699.0|2.9
-Stanley Gauss|1000|12|6.9|11.0|5610.8|2.9
-Stanley Gauss|1000|12|6.9|11.0|5553.7|2.9
-Stanley Gauss|1000|14|6.9|11.1|5628.5|2.9
-Stanley Gauss|1000|15|6.9|10.9|5509.9|2.9
-Stanley Gauss|1000|16|6.8|10.9|5523.7|2.8
-Stanley Gauss|1000|16|6.9|11.0|5560.3|2.9
-Stanley Gauss|1000|17|6.9|11.2|5729.6|2.9
+evo-baseline|1000|0|5.8|9.4|2606.5|2.8
+evo-baseline|1000|1|5.8|9.5|2680.8|2.8
+evo-baseline|1000|1|5.9|9.6|2656.9|2.9
+evo-baseline|1000|1|5.9|9.5|2618.0|2.9
+evo-baseline|1000|2|5.8|9.5|2646.9|2.8
+evo-baseline|1000|2|5.8|9.5|2597.9|2.8
+evo-baseline|1000|2|5.8|9.6|2709.7|2.8
+evo-baseline|1000|2|5.9|9.5|2645.2|2.9
+evo-baseline|1000|3|5.7|9.1|2501.1|2.7
+evo-baseline|1000|3|5.9|9.7|2708.6|2.9
+stanley-baseline|1000|26|6.8|10.9|5585.7|2.8
+stanley-baseline|1000|26|6.8|10.9|5501.4|2.8
+stanley-baseline|1000|34|6.8|10.8|5697.1|2.8
+stanley-baseline|1000|34|6.8|10.9|5547.1|2.8
+stanley-baseline|1000|35|6.8|10.7|5532.3|2.8
+stanley-baseline|1000|38|6.8|10.9|5546.1|2.8
+stanley-baseline|1000|38|6.8|11.0|5744.4|2.8
+stanley-baseline|1000|41|6.7|10.6|5598.8|2.7
+stanley-baseline|1000|45|6.8|10.9|5618.7|2.8
+stanley-baseline|1000|50|6.8|10.7|5461.9|2.8
+stanley-gauss|1000|8|6.9|11.0|5533.3|2.9
+stanley-gauss|1000|8|6.9|11.1|5535.8|2.9
+stanley-gauss|1000|9|6.9|11.2|5699.0|2.9
+stanley-gauss|1000|12|6.9|11.0|5610.8|2.9
+stanley-gauss|1000|12|6.9|11.0|5553.7|2.9
+stanley-gauss|1000|14|6.9|11.1|5628.5|2.9
+stanley-gauss|1000|15|6.9|10.9|5509.9|2.9
+stanley-gauss|1000|16|6.8|10.9|5523.7|2.8
+stanley-gauss|1000|16|6.9|11.0|5560.3|2.9
+stanley-gauss|1000|17|6.9|11.2|5729.6|2.9
+evo-novelty|1000|10|5.6|9.0|2769.4|2.6
+evo-novelty|1000|6|5.6|9.0|2748.4|2.6
+evo-novelty|1000|14|5.7|9.0|2765.7|2.7
+evo-novelty|1000|8|5.7|9.0|2745.6|2.7
+evo-novelty|1000|7|5.7|9.1|2769.0|2.7
+evo-novelty|1000|7|5.7|9.2|2854.2|2.7
+evo-novelty|1000|7|5.7|9.1|2813.0|2.7
+evo-novelty|1000|9|5.7|9.2|2795.6|2.7
+evo-novelty|1000|12|5.7|9.2|2788.5|2.7
+evo-novelty|1000|11|5.8|9.4|2889.2|2.8
