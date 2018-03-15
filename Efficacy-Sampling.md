@@ -25,6 +25,7 @@ NOTE: normally one would explore the fitness differences between the two version
 [[images/xor-complexity.png]]
 
 You can see from both charts that the `ReLU` version not only executes, on average, in less time but also produces smaller networks. The purple part of the columns is the space shared by both series, shown separately here:
+
 [[images/xor-complexity-steepened-only.png]] [[images/xor-complexity-relu-only.png]]
 
 
