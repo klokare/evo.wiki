@@ -31,4 +31,4 @@ You can see from both charts that the `ReLU` version not only executes, on avera
 
 Some notes:
 * The `histogram` application makes use of the [plot](https://github.com/gonum/plot) from the kind folks at [gonum](https://github.com/gonum).
-* If your results contain cases where some are solved and some are not, use the `--unsolved` flag to exclude the failures in the comparison
+* If your results contain cases where some are solved and some are not, use the `--solved` flag to exclude the failures in the comparison
